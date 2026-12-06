@@ -59,7 +59,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-10-07 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-10-07 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-10-07 |
-| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Easy | 2026-10-07 |
+| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-10-07 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-10-07 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-10-06 |
 | [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-10-06 |
