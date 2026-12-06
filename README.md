@@ -133,7 +133,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Medium | 2026-10-02 |
 | [Break Through](./practice/sql/break-through) | SQL | Medium | 2026-10-02 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Easy | 2026-10-02 |
-| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Easy | 2026-10-02 |
+| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-10-02 |
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-10-02 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-10-02 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-10-02 |
