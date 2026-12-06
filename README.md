@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Easy | 2026-10-06 |
 | [Log Levels](./practice/sql/log-levels) | SQL | Easy | 2026-10-06 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Easy | 2026-10-06 |
-| [This Year's Class](./practice/sql/this-year-s-class) | SQL | Easy | 2026-10-06 |
+| [This Year's Class](./practice/sql/this-year-s-class) | SQL | Medium | 2026-10-06 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-10-06 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-10-06 |
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-10-06 |
