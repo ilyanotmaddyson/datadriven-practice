@@ -159,7 +159,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Medium | 2026-09-29 |
 | [Products Without Sales](./practice/sql/products-without-sales) | SQL | Easy | 2026-09-25 |
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-09-24 |
-| [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Medium | 2026-09-23 |
+| [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-09-23 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-09-23 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-09-22 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-09-22 |
