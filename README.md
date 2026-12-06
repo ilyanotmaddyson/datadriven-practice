@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Views by Specific Users](./practice/sql/views-by-specific-users) | SQL | Easy | 2026-10-23 |
 | [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Medium | 2026-10-23 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Easy | 2026-10-23 |
-| [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Easy | 2026-10-23 |
+| [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Hard | 2026-10-23 |
 | [The One That Flew](./practice/sql/the-one-that-flew) | SQL | Hard | 2026-10-23 |
 | [Latency Variance and Std Dev](./practice/sql/latency-variance-and-std-dev) | SQL | Hard | 2026-10-23 |
 | [Average Node CPU by Region](./practice/sql/average-node-cpu-by-region) | SQL | Easy | 2026-10-23 |
