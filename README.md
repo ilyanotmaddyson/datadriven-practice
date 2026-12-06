@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Easy | 2026-10-08 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Easy | 2026-10-08 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Easy | 2026-10-08 |
-| [Content Session Counts](./practice/sql/content-session-counts) | SQL | Medium | 2026-10-07 |
+| [Content Session Counts](./practice/sql/content-session-counts) | SQL | Easy | 2026-10-07 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-10-07 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-10-07 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-10-07 |
