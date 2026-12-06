@@ -150,7 +150,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-09-29 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Easy | 2026-09-29 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-09-29 |
-| [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Easy | 2026-09-29 |
+| [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-09-29 |
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-09-29 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-09-29 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-09-29 |
