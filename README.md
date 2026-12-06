@@ -71,7 +71,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Easy | 2026-10-06 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Easy | 2026-10-06 |
 | [The Vanishing Rows](./practice/sql/the-vanishing-rows) | SQL | Easy | 2026-10-06 |
-| [The Far Ends](./practice/sql/the-far-ends) | SQL | Easy | 2026-10-06 |
+| [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-10-06 |
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-10-06 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-06 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-10-06 |
