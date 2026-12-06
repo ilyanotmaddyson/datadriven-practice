@@ -124,7 +124,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Easy | 2026-10-02 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Easy | 2026-10-02 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-10-02 |
-| [Regional Profits](./practice/sql/regional-profits) | SQL | Easy | 2026-10-02 |
+| [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-10-02 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-10-02 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-10-02 |
