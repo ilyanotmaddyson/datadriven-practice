@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Easy | 2026-10-07 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Medium | 2026-10-07 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-10-07 |
-| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-10-07 |
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-07 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-10-07 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-10-07 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-10-07 |
