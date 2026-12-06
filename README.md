@@ -111,7 +111,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-10-04 |
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-10-04 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Easy | 2026-10-04 |
-| [Platform Check](./practice/sql/platform-check) | SQL | Easy | 2026-10-04 |
+| [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-10-04 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-10-04 |
 | [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-04 |
 | [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-10-04 |
