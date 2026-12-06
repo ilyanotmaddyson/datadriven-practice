@@ -165,7 +165,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Easy | 2026-09-22 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-09-22 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-09-22 |
-| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-09-21 |
+| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-09-21 |
 | [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Hard | 2026-09-21 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-09-21 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-09-21 |
