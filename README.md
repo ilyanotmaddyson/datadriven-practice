@@ -97,7 +97,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Medium | 2026-10-05 |
 | [Top Alert Resolvers](./practice/sql/top-alert-resolvers) | SQL | Medium | 2026-10-05 |
 | [Regions by Alert Volume](./practice/sql/regions-by-alert-volume) | SQL | Medium | 2026-10-05 |
-| [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Medium | 2026-10-05 |
+| [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-10-05 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-10-05 |
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-10-05 |
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-10-05 |
