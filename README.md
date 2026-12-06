@@ -44,7 +44,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Easy | 2026-10-11 |
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Easy | 2026-10-11 |
 | [Peak Metric Per Department](./practice/sql/peak-metric-per-department) | SQL | Easy | 2026-10-10 |
-| [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Easy | 2026-10-09 |
+| [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-10-09 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-10-08 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-10-08 |
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-10-08 |
