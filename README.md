@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Slow Production Deploys](./practice/sql/slow-production-deploys) | SQL | Easy | 2026-10-23 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-10-23 |
 | [Find Deploy Authors](./practice/sql/find-deploy-authors) | SQL | Easy | 2026-10-22 |
-| [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Medium | 2026-10-22 |
+| [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Easy | 2026-10-22 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-10-20 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-10-20 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-10-16 |
