@@ -90,7 +90,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Easy | 2026-10-06 |
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Medium | 2026-10-05 |
 | [Tables With Many DQ Failures](./practice/sql/tables-with-many-dq-failures) | SQL | Medium | 2026-10-05 |
-| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Easy | 2026-10-05 |
+| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-10-05 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-10-05 |
 | [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-10-05 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-10-05 |
