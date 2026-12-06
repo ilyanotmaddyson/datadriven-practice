@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [This Year's Class](./practice/sql/this-year-s-class) | SQL | Easy | 2026-10-06 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-10-06 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-10-06 |
-| [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Easy | 2026-10-06 |
+| [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-10-06 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-10-06 |
 | [The Vanishing Rows](./practice/sql/the-vanishing-rows) | SQL | Easy | 2026-10-06 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-10-06 |
