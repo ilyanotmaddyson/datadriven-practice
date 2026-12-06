@@ -170,7 +170,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Medium | 2026-09-21 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Medium | 2026-09-21 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-09-21 |
-| [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Easy | 2026-09-21 |
+| [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-09-21 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-09-18 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-09-17 |
 
