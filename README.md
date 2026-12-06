@@ -88,7 +88,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Easy | 2026-10-06 |
 | [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Easy | 2026-10-06 |
 | [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Easy | 2026-10-06 |
-| [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Medium | 2026-10-05 |
+| [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-10-05 |
 | [Tables With Many DQ Failures](./practice/sql/tables-with-many-dq-failures) | SQL | Medium | 2026-10-05 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-10-05 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-10-05 |
