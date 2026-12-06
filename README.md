@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-10-08 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Easy | 2026-10-08 |
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Easy | 2026-10-08 |
-| [Click Revenue](./practice/sql/click-revenue) | SQL | Easy | 2026-10-08 |
+| [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-10-08 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Medium | 2026-10-08 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-10-08 |
 | [Content Session Counts](./practice/sql/content-session-counts) | SQL | Easy | 2026-10-07 |
