@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 |---|---|---|---|
 | [Stock Status](./practice/sql/stock-status) | SQL | Easy | 2026-10-23 |
 | [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-10-23 |
-| [Top of the Line](./practice/sql/top-of-the-line) | SQL | Easy | 2026-10-23 |
+| [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-10-23 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-10-23 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-10-23 |
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-10-23 |
