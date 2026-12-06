@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-10-16 |
 | [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-10-16 |
 | [Highest Cost Per Team](./practice/sql/highest-cost-per-team) | SQL | Easy | 2026-10-15 |
-| [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Easy | 2026-10-13 |
+| [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Hard | 2026-10-13 |
 | [Early 2026 Data Pipelines](./practice/sql/early-year-data-pipelines) | SQL | Easy | 2026-10-12 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-10-11 |
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-10-11 |
