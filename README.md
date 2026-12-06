@@ -100,7 +100,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Medium | 2026-10-05 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-10-05 |
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-10-05 |
-| [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Easy | 2026-10-05 |
+| [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-10-05 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-10-05 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-10-04 |
 | [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-10-04 |
