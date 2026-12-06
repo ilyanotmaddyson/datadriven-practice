@@ -138,7 +138,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Medium | 2026-10-02 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Easy | 2026-10-02 |
 | [The Tag Order](./practice/sql/the-tag-order) | SQL | Hard | 2026-10-02 |
-| [Where Users Linger](./practice/sql/where-users-linger) | SQL | Easy | 2026-10-02 |
+| [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-02 |
 | [Clean Exit](./practice/sql/clean-exit) | SQL | Easy | 2026-10-02 |
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-10-02 |
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-10-01 |
