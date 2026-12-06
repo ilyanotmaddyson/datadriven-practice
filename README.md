@@ -121,7 +121,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Easy | 2026-10-03 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-10-02 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Easy | 2026-10-02 |
-| [Whale Watch](./practice/sql/whale-watch) | SQL | Easy | 2026-10-02 |
+| [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-10-02 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-10-02 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-10-02 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-02 |
