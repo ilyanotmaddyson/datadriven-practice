@@ -155,7 +155,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-09-29 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-09-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-09-29 |
-| [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-09-29 |
+| [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-09-29 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-09-29 |
 | [Products Without Sales](./practice/sql/products-without-sales) | SQL | Medium | 2026-09-25 |
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-09-24 |
