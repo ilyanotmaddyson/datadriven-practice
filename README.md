@@ -147,7 +147,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-09-30 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-09-30 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-09-30 |
-| [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-09-29 |
+| [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-09-29 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-09-29 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-09-29 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-09-29 |
