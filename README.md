@@ -126,7 +126,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-10-02 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-10-02 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-10-02 |
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-10-02 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-02 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-10-02 |
 | [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-10-02 |
