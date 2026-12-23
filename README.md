@@ -100,7 +100,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-10-05 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-10-05 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-10-05 |
-| [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-10-05 |
+| [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2026-10-05 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-10-05 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-10-04 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-10-04 |
