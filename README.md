@@ -172,7 +172,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-09-21 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-09-21 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-09-18 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-09-17 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-09-17 |
 
 <!-- datadriven:index:end -->
 
