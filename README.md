@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-10-08 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-08 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-10-08 |
-| [Content Session Counts](./practice/sql/content-session-counts) | SQL | Easy | 2026-10-07 |
+| [Behind Every Page](./practice/sql/behind-every-page) | SQL | Easy | 2026-10-07 |
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-10-07 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-10-07 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-10-07 |
