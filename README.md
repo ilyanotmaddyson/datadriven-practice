@@ -117,7 +117,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-10-04 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-04 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-03 |
-| [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-10-03 |
+| [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-10-03 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-10-03 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-10-02 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-10-02 |
