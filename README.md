@@ -168,7 +168,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-09-21 |
 | [The Long Road Live](./practice/sql/the-long-road-live) | SQL | Hard | 2026-09-21 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-09-21 |
-| [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-09-21 |
+| [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-09-21 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-09-21 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-09-21 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-09-18 |
