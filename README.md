@@ -114,7 +114,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-10-04 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-10-04 |
 | [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-04 |
-| [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-10-04 |
+| [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-04 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-04 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-03 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-10-03 |
