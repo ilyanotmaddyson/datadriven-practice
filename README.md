@@ -104,7 +104,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-10-05 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-10-04 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-10-04 |
-| [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-10-04 |
+| [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-10-04 |
 | [Auth Endpoints](./practice/sql/auth-endpoints) | SQL | Easy | 2026-10-04 |
 | [Last Server Activity](./practice/sql/last-server-activity) | SQL | Easy | 2026-10-04 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-10-04 |
