@@ -40,7 +40,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-10-16 |
 | [Charged to the Cloud](./practice/sql/charged-to-the-cloud) | SQL | Medium | 2026-10-15 |
 | [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-10-13 |
-| [Early 2026 Data Pipelines](./practice/sql/early-year-data-pipelines) | SQL | Easy | 2026-10-12 |
+| [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-10-12 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-10-11 |
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-10-11 |
 | [Peak Metric Per Department](./practice/sql/peak-metric-per-department) | SQL | Easy | 2026-10-10 |
