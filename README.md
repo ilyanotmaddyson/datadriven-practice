@@ -135,7 +135,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-10-02 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-10-02 |
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-10-02 |
-| [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-10-02 |
+| [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-10-02 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-10-02 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-10-02 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-02 |
