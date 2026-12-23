@@ -164,7 +164,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-09-22 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-09-22 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-09-22 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-09-22 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-09-22 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-09-21 |
 | [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Hard | 2026-09-21 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-09-21 |
