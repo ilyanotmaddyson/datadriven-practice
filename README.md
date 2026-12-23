@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-10-16 |
 | [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-10-16 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-10-16 |
-| [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-10-16 |
+| [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2026-10-16 |
 | [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-10-16 |
 | [Charged to the Cloud](./practice/sql/charged-to-the-cloud) | SQL | Medium | 2026-10-15 |
 | [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-10-13 |
