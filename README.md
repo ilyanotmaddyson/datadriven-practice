@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-10-08 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-10-08 |
 | [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-10-08 |
-| [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-10-08 |
+| [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-10-08 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-08 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-10-08 |
 | [Behind Every Page](./practice/sql/behind-every-page) | SQL | Easy | 2026-10-07 |
