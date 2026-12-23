@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-10-09 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-10-08 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-10-08 |
-| [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-10-08 |
+| [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-10-08 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-10-08 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-08 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-10-08 |
