@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-10-06 |
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-10-06 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-06 |
-| [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-10-06 |
+| [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-10-06 |
 | [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-10-06 |
 | [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-10-06 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-10-06 |
