@@ -158,7 +158,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-09-29 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-09-29 |
 | [Products Without Sales](./practice/sql/products-without-sales) | SQL | Medium | 2026-09-25 |
-| [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-09-24 |
+| [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-09-24 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-09-23 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-09-23 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-09-22 |
