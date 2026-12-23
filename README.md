@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-10-08 |
 | [Content Session Counts](./practice/sql/content-session-counts) | SQL | Easy | 2026-10-07 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-10-07 |
-| [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-10-07 |
+| [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-10-07 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-10-07 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-10-07 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-07 |
