@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-10-20 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-10-20 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-10-16 |
-| [The February Cohort](./practice/sql/the-february-cohort) | SQL | Easy | 2026-10-16 |
+| [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-10-16 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-10-16 |
 | [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-10-16 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-10-16 |
