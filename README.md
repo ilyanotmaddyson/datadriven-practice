@@ -91,7 +91,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-10-05 |
 | [Tables With Many DQ Failures](./practice/sql/tables-with-many-dq-failures) | SQL | Medium | 2026-10-05 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-10-05 |
-| [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-10-05 |
+| [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-10-05 |
 | [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-10-05 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-10-05 |
 | [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-10-05 |
