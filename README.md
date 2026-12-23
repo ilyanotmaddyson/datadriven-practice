@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-10-16 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-10-16 |
 | [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-10-16 |
-| [Highest Cost Per Team](./practice/sql/highest-cost-per-team) | SQL | Medium | 2026-10-15 |
+| [Charged to the Cloud](./practice/sql/charged-to-the-cloud) | SQL | Medium | 2026-10-15 |
 | [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-10-13 |
 | [Early 2026 Data Pipelines](./practice/sql/early-year-data-pipelines) | SQL | Easy | 2026-10-12 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-10-11 |
