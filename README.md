@@ -132,7 +132,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-10-02 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-10-02 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-10-02 |
-| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-10-02 |
+| [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-10-02 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-10-02 |
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-10-02 |
 | [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-10-02 |
