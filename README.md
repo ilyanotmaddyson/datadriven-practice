@@ -162,7 +162,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-09-23 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-09-23 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-09-22 |
-| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-09-22 |
+| [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-09-22 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-09-22 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-09-22 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-09-21 |
