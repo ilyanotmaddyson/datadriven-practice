@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-23 |
 | [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-10-23 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-10-23 |
-| [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-10-23 |
+| [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-10-23 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-10-23 |
 | [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-10-23 |
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-10-23 |
