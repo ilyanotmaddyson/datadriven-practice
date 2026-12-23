@@ -124,7 +124,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-10-02 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-10-02 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-10-02 |
-| [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-02 |
+| [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-10-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-10-02 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-10-02 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-02 |
