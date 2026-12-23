@@ -133,7 +133,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-10-02 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-10-02 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-10-02 |
-| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-10-02 |
+| [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-10-02 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-10-02 |
 | [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-10-02 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-10-02 |
