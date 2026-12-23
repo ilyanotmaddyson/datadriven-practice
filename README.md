@@ -151,7 +151,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-09-29 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-09-29 |
 | [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-09-29 |
-| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-09-29 |
+| [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-09-29 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-09-29 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-09-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-09-29 |
