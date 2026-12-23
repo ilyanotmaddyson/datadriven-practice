@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-10-23 |
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-10-23 |
 | [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Medium | 2026-10-23 |
-| [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-23 |
+| [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-10-23 |
 | [Peak Hour Power Callers](./practice/sql/peak-hour-power-callers) | SQL | Medium | 2026-10-23 |
 | [Views by Specific Users](./practice/sql/views-by-specific-users) | SQL | Easy | 2026-10-23 |
 | [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Easy | 2026-10-23 |
