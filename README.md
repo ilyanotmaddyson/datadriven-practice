@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-10-23 |
 | [Special Delivery](./practice/sql/special-delivery) | SQL | Medium | 2026-10-23 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-10-23 |
-| [Peak Hour Power Callers](./practice/sql/peak-hour-power-callers) | SQL | Medium | 2026-10-23 |
+| [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-10-23 |
 | [Views by Specific Users](./practice/sql/views-by-specific-users) | SQL | Easy | 2026-10-23 |
 | [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Easy | 2026-10-23 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-10-23 |
