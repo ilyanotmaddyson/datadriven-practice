@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-10-16 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-10-16 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-10-16 |
-| [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-10-16 |
+| [The Ad Came Back](./practice/sql/the-ad-came-back) | SQL | Easy | 2026-10-16 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-10-16 |
 | [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2026-10-16 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-10-16 |
