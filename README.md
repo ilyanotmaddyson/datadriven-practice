@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-10-07 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-07 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-10-07 |
-| [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-10-07 |
+| [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-07 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-07 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-10-07 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-10-06 |
