@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Content Session Counts](./practice/sql/content-session-counts) | SQL | Easy | 2026-10-07 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-10-07 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-10-07 |
-| [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-10-07 |
+| [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-10-07 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-10-07 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-07 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-10-07 |
