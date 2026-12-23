@@ -142,7 +142,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Clean Exit](./practice/sql/clean-exit) | SQL | Easy | 2026-10-02 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-10-02 |
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-10-01 |
-| [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-09-30 |
+| [The Bargain Aisle](./practice/sql/the-bargain-aisle) | SQL | Easy | 2026-09-30 |
 | [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-09-30 |
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-09-30 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-09-30 |
