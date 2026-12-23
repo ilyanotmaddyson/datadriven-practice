@@ -76,7 +76,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-06 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-10-06 |
 | [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-10-06 |
-| [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-10-06 |
+| [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-10-06 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-10-06 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-10-06 |
 | [Top 5 Slowest DNS Lookups](./practice/sql/top-5-slowest-dns-lookups) | SQL | Hard | 2026-10-06 |
