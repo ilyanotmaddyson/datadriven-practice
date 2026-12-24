@@ -75,7 +75,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-10-06 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-06 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-10-06 |
-| [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-10-06 |
+| [Room to Land](./practice/sql/room-to-land) | SQL | Easy | 2026-10-06 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-10-06 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-10-06 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-10-06 |
