@@ -122,7 +122,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-10-02 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-10-02 |
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-10-02 |
-| [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-10-02 |
+| [The Mood at Work](./practice/sql/the-mood-at-work) | SQL | Medium | 2026-10-02 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-10-02 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-10-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-10-02 |
