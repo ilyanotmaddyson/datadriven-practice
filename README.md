@@ -144,7 +144,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-10-01 |
 | [The Bargain Aisle](./practice/sql/the-bargain-aisle) | SQL | Easy | 2026-09-30 |
 | [Caller Unknown](./practice/sql/caller-unknown) | SQL | Medium | 2026-09-30 |
-| [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-09-30 |
+| [Before the Maintenance Window](./practice/sql/before-the-maintenance-window) | SQL | Easy | 2026-09-30 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-09-30 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-09-30 |
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-09-29 |
