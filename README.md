@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Log Levels](./practice/sql/log-levels) | SQL | Easy | 2026-10-06 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-10-06 |
 | [This Year's Class](./practice/sql/this-year-s-class) | SQL | Medium | 2026-10-06 |
-| [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-10-06 |
+| [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-10-06 |
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-10-06 |
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-10-06 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-10-06 |
