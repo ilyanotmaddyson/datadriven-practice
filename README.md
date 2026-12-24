@@ -70,7 +70,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-10-06 |
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-10-06 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-10-06 |
-| [The Vanishing Rows](./practice/sql/the-vanishing-rows) | SQL | Easy | 2026-10-06 |
+| [The Unseen Audience](./practice/sql/the-unseen-audience) | SQL | Easy | 2026-10-06 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-10-06 |
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-10-06 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-06 |
