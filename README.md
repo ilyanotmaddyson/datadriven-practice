@@ -96,7 +96,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Front of the Store](./practice/sql/front-of-the-store) | SQL | Easy | 2026-10-05 |
 | [The Pocket Vote](./practice/sql/the-pocket-vote) | SQL | Easy | 2026-10-05 |
 | [Saw It Through](./practice/sql/saw-it-through) | SQL | Medium | 2026-10-05 |
-| [Regions by Alert Volume](./practice/sql/regions-by-alert-volume) | SQL | Easy | 2026-10-05 |
+| [Wherever It Rings](./practice/sql/wherever-it-rings) | SQL | Easy | 2026-10-05 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-10-05 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-10-05 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-10-05 |
