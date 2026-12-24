@@ -111,7 +111,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Before We Buy More](./practice/sql/before-we-buy-more) | SQL | Easy | 2026-10-04 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-10-04 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-10-04 |
-| [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-10-04 |
+| [The Long Stay](./practice/sql/the-long-stay) | SQL | Medium | 2026-10-04 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-10-04 |
 | [Idle Hands](./practice/sql/idle-hands) | SQL | Easy | 2026-10-04 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-04 |
