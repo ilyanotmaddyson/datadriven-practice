@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Special Delivery](./practice/sql/special-delivery) | SQL | Medium | 2026-10-23 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-10-23 |
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-10-23 |
-| [Views by Specific Users](./practice/sql/views-by-specific-users) | SQL | Easy | 2026-10-23 |
+| [An Unlikely Audience](./practice/sql/an-unlikely-audience) | SQL | Easy | 2026-10-23 |
 | [Failed Inspection](./practice/sql/failed-inspection) | SQL | Easy | 2026-10-23 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-10-23 |
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Hard | 2026-10-23 |
