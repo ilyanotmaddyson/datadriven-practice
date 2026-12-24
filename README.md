@@ -86,7 +86,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-06 |
 | [Past the Red Line](./practice/sql/past-the-red-line) | SQL | Medium | 2026-10-06 |
 | [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Hard | 2026-10-06 |
-| [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Medium | 2026-10-06 |
+| [Home Screen Advantage](./practice/sql/home-screen-advantage) | SQL | Medium | 2026-10-06 |
 | [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Medium | 2026-10-06 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-10-05 |
 | [Where Trouble Gathers](./practice/sql/where-trouble-gathers) | SQL | Medium | 2026-10-05 |
