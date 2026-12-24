@@ -157,7 +157,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-09-29 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-09-29 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-09-29 |
-| [Products Without Sales](./practice/sql/products-without-sales) | SQL | Medium | 2026-09-25 |
+| [Left on the Shelf](./practice/sql/left-on-the-shelf) | SQL | Medium | 2026-09-25 |
 | [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-09-24 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-09-23 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-09-23 |
