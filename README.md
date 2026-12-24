@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [This Year's Class](./practice/sql/this-year-s-class) | SQL | Medium | 2026-10-06 |
 | [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-10-06 |
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-10-06 |
-| [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-10-06 |
+| [The Winter Guests](./practice/sql/the-winter-guests) | SQL | Medium | 2026-10-06 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-10-06 |
 | [The Unseen Audience](./practice/sql/the-unseen-audience) | SQL | Easy | 2026-10-06 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-10-06 |
