@@ -84,7 +84,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-10-06 |
 | [The Well-Defended Borders](./practice/sql/the-well-defended-borders) | SQL | Medium | 2026-10-06 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-06 |
-| [Overloaded Infrastructure Nodes](./practice/sql/overloaded-infrastructure-nodes) | SQL | Medium | 2026-10-06 |
+| [Past the Red Line](./practice/sql/past-the-red-line) | SQL | Medium | 2026-10-06 |
 | [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Hard | 2026-10-06 |
 | [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Medium | 2026-10-06 |
 | [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Medium | 2026-10-06 |
