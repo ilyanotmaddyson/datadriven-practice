@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-10-23 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-10-23 |
 | [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-10-23 |
-| [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-10-23 |
+| [Split Decision](./practice/sql/split-decision) | SQL | Easy | 2026-10-23 |
 | [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-10-23 |
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-10-23 |
 | [Special Delivery](./practice/sql/special-delivery) | SQL | Medium | 2026-10-23 |
