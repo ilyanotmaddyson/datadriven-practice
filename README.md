@@ -129,7 +129,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-10-02 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-02 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-10-02 |
-| [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-10-02 |
+| [Let Off Easy](./practice/sql/let-off-easy) | SQL | Medium | 2026-10-02 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-10-02 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-10-02 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-10-02 |
