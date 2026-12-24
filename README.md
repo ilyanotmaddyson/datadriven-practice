@@ -95,7 +95,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-10-05 |
 | [Front of the Store](./practice/sql/front-of-the-store) | SQL | Easy | 2026-10-05 |
 | [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-10-05 |
-| [Top Alert Resolvers](./practice/sql/top-alert-resolvers) | SQL | Medium | 2026-10-05 |
+| [Saw It Through](./practice/sql/saw-it-through) | SQL | Medium | 2026-10-05 |
 | [Regions by Alert Volume](./practice/sql/regions-by-alert-volume) | SQL | Easy | 2026-10-05 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-10-05 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-10-05 |
