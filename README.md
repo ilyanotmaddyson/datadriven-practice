@@ -81,7 +81,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-10-06 |
 | [Top 5 Slowest DNS Lookups](./practice/sql/top-5-slowest-dns-lookups) | SQL | Hard | 2026-10-06 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-10-06 |
-| [Successful Pipeline Runs](./practice/sql/successful-pipeline-runs) | SQL | Medium | 2026-10-06 |
+| [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-10-06 |
 | [The Well-Defended Borders](./practice/sql/the-well-defended-borders) | SQL | Medium | 2026-10-06 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-06 |
 | [Overloaded Infrastructure Nodes](./practice/sql/overloaded-infrastructure-nodes) | SQL | Medium | 2026-10-06 |
