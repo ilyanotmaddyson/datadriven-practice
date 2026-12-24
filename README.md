@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-10-13 |
 | [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-10-12 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-10-11 |
-| [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-10-11 |
+| [The Uncredited Three](./practice/sql/the-uncredited-three) | SQL | Medium | 2026-10-11 |
 | [Above the Ceiling](./practice/sql/above-the-ceiling) | SQL | Easy | 2026-10-10 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-10-09 |
 | [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-10-08 |
