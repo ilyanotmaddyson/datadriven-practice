@@ -79,7 +79,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-10-06 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-10-06 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-10-06 |
-| [Top 5 Slowest DNS Lookups](./practice/sql/top-5-slowest-dns-lookups) | SQL | Hard | 2026-10-06 |
+| [The Name Escapes Me](./practice/sql/the-name-escapes-me) | SQL | Hard | 2026-10-06 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-10-06 |
 | [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-10-06 |
 | [The Well-Defended Borders](./practice/sql/the-well-defended-borders) | SQL | Medium | 2026-10-06 |
