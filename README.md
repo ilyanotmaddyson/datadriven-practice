@@ -106,7 +106,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-10-04 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-10-04 |
 | [Auth Endpoints](./practice/sql/auth-endpoints) | SQL | Easy | 2026-10-04 |
-| [Last Server Activity](./practice/sql/last-server-activity) | SQL | Easy | 2026-10-04 |
+| [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2026-10-04 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-10-04 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-10-04 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-10-04 |
