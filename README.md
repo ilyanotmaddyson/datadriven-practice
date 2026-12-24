@@ -60,7 +60,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-10-07 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-07 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-07 |
-| [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-10-07 |
+| [Rented by the Hour](./practice/sql/rented-by-the-hour) | SQL | Easy | 2026-10-07 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-10-06 |
 | [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-10-06 |
 | [Logged at Full Speed](./practice/sql/logged-at-full-speed) | SQL | Easy | 2026-10-06 |
