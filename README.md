@@ -108,7 +108,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [Held at the Door](./practice/sql/held-at-the-door) | SQL | Easy | 2026-10-04 |
 | [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2026-10-04 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-10-04 |
-| [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-10-04 |
+| [Before We Buy More](./practice/sql/before-we-buy-more) | SQL | Easy | 2026-10-04 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-10-04 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-10-04 |
 | [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-10-04 |
