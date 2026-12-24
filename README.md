@@ -113,7 +113,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ilyanotmaddyson), committe
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-10-04 |
 | [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-10-04 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-10-04 |
-| [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-04 |
+| [Idle Hands](./practice/sql/idle-hands) | SQL | Easy | 2026-10-04 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-04 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-04 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-03 |
